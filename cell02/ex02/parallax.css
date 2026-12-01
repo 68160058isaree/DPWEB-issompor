@@ -1,0 +1,7 @@
+body { margin: 0; font-family: sans-serif; }
+.parallax { min-height: 100vh; display: flex; align-items: center; justify-content: center;
+            background-attachment: fixed; background-position: center; background-size: cover; }
+.img1 { background-image: url("https://picsum.photos/id/1018/1600/900"); }
+.img2 { background-image: url("https://picsum.photos/id/1015/1600/900"); }
+.parallax h1 { color: white; font-size: 3em; text-shadow: 2px 2px 8px black; text-align: center; }
+.black { background: #000; color: #fff; min-height: 60vh; display: flex; align-items: center; justify-content: center; }
