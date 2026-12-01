@@ -1,0 +1,2 @@
+body { margin: 0; height: 100vh; display: flex; justify-content: center; align-items: center; background: white; }
+button { padding: 14px 28px; font-size: 1.1em; cursor: pointer; }
