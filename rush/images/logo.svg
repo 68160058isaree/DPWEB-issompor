@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 60" role="img" aria-label="ทายคำ">
+  <rect x="2" y="2" width="50" height="50" rx="6" fill="#538d4e"/>
+  <rect x="56" y="2" width="50" height="50" rx="6" fill="#b59f3b"/>
+  <rect x="110" y="2" width="50" height="50" rx="6" fill="#3a3a3c"/>
+  <rect x="164" y="2" width="50" height="50" rx="6" fill="#538d4e"/>
+  <rect x="218" y="2" width="50" height="50" rx="6" fill="#3a3a3c"/>
+  <g fill="#fff" font-family="Tahoma, 'Noto Sans Thai', sans-serif" font-size="32" font-weight="bold" text-anchor="middle">
+    <text x="27" y="40">ท</text>
+    <text x="81" y="40">า</text>
+    <text x="135" y="40">ย</text>
+    <text x="189" y="40">ค</text>
+    <text x="243" y="40">ำ</text>
+  </g>
+</svg>
