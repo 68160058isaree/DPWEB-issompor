@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ทายคำไทย - Wordle ภาษาไทย</title>
+  <link rel="icon" href="images/icon.svg" type="image/svg+xml">
+  <!-- ฟอนต์จาก Google (ถ้าไม่มีอินเทอร์เน็ตจะใช้ฟอนต์สำรองใน CSS) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== แถบนำทาง (sticky) ===== -->
+  <header class="navbar">
+    <a class="brand" href="#home">
+      <img src="images/icon.svg" alt="" width="32" height="32">
+      <span>ทายคำไทย</span>
+    </a>
+    <nav aria-label="เมนูหลัก">
+      <ul>
+        <li><a href="#home">หน้าแรก</a></li>
+        <li><a href="#play">เล่นเกม</a></li>
+        <li><a href="#howto">วิธีเล่น</a></li>
+        <li><a href="#stats">สถิติ</a></li>
+      </ul>
+    </nav>
+    <button id="theme-toggle" type="button" aria-label="สลับโหมดมืด/สว่าง">🌙</button>
+  </header>
+
+  <main>
+    <!-- ===== 1. หน้าแรก ===== -->
+    <section id="home" class="hero">
+      <img src="images/logo.svg" alt="ตารางคำภาษาไทย 5 ช่อง สะกดว่า ทายคำ" class="hero-img">
+      <h1>ทายคำไทย</h1>
+      <p class="lead">เกม Wordle ภาษาไทย เดาคำ 5 ตัวอักษรให้ได้ภายใน 6 ครั้ง</p>
+      <a class="btn" href="#play">เริ่มเล่นเลย</a>
+    </section>
+
+    <!-- ===== 2. เล่นเกม ===== -->
+    <section id="play">
+      <h2>เล่นเกม</h2>
+      <p id="message" class="message" role="status" aria-live="polite"></p>
+      <div id="board" class="board" aria-label="ตารางเดาคำ"></div>
+      <input id="guess-input" class="guess-input" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="พิมพ์คำเดา" placeholder="พิมพ์คำไทย 5 ตัวอักษร">
+      <div id="keyboard" class="keyboard" aria-label="แป้นพิมพ์ไทย"></div>
+      <button id="new-game" class="btn" type="button">เล่นใหม่</button>
+    </section>
+
+    <!-- ===== 3. วิธีเล่น ===== -->
+    <section id="howto">
+      <h2>วิธีเล่น</h2>
+      <ul class="rules">
+        <li>เดาคำไทยที่มี <strong>5 ตัวอักษร</strong> ภายใน <strong>6 ครั้ง</strong></li>
+        <li>สระและวรรณยุกต์นับเป็น 1 ตัวอักษร เช่น "ปลาทู" = ป ล า ท ู</li>
+        <li>กด Enter เพื่อส่งคำตอบ ถ้าพิมพ์ไม่ครบ 5 ตัวจะส่งไม่ได้</li>
+      </ul>
+      <div class="legend">
+        <div><span class="tile correct">ป</span> ถูกตัวและถูกตำแหน่ง</div>
+        <div><span class="tile present">ล</span> มีในคำ แต่ผิดตำแหน่ง</div>
+        <div><span class="tile absent">ก</span> ไม่มีในคำ</div>
+      </div>
+    </section>
+
+    <!-- ===== 4. สถิติ ===== -->
+    <section id="stats">
+      <h2>สถิติของคุณ</h2>
+      <div class="stats-grid">
+        <div class="stat"><span id="stat-played">0</span><small>เล่นแล้ว</small></div>
+        <div class="stat"><span id="stat-winrate">0%</span><small>ชนะ</small></div>
+        <div class="stat"><span id="stat-streak">0</span><small>ชนะติดต่อกัน</small></div>
+        <div class="stat"><span id="stat-best">0</span><small>ติดต่อกันสูงสุด</small></div>
+      </div>
+      <button id="reset-stats" class="btn secondary" type="button">ล้างสถิติ</button>
+    </section>
+
+  </main>
+
+  <footer>© 2026 ทายคำไทย - 42 Bangkok Discovery Piscine Rush</footer>
+
+  <script src="js/words.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
